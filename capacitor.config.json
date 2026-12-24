@@ -1,0 +1,6 @@
+{
+  "appId": "com.pinky.rainbowworld",
+  "appName": "Pinky Rainbow World",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
